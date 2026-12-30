@@ -1,4 +1,11 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+:root {
+  --bg: #000028;
+  --cover: url(../images/cover-image-dark.png);
+  --text: #f1b2ce;
+  --accent: #ff0070;
+  --control: #ff0070;
+  --title: #db00ff;
+  --highlight-text: #000028;
+  --rec: flex;
+  --gap: 10px;
+}
